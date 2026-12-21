@@ -697,8 +697,8 @@ ul { list-style: none; }
     gap: 16px;
     padding: 10px 0;
     border-bottom: 1px solid #d9d9d9;
-    page-break-inside: avoid;
-    break-inside: avoid;
+    page-break-inside: auto;
+    break-inside: auto;
   }
   .section:last-child { border-bottom: none; }
 
@@ -799,9 +799,17 @@ ul { list-style: none; }
   a { color: inherit; text-decoration: none; }
 
   /* Avoid awkward breaks */
-  .project, .entry, .skill-group {
+  .project, .entry, .skill-group, .cert-list li {
     page-break-inside: avoid;
     break-inside: avoid;
+  }
+  .section-label {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  .entry-head, .project-head {
+    page-break-after: avoid;
+    break-after: avoid;
   }
   h2, h3 { page-break-after: avoid; break-after: avoid; }
 }

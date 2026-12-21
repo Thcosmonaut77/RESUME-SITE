@@ -24,12 +24,6 @@ const fs = require("fs");
       format: "A4",
       printBackground: true,
       preferCSSPageSize: true,
-      margin: {
-        top: "0.45in",
-        right: "0.45in",
-        bottom: "0.4in",
-        left: "0.45in",
-      },
       displayHeaderFooter: false,
     });
 
